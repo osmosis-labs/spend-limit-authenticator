@@ -24,7 +24,7 @@ sl-util config example > config.toml
 
 edit `config.toml` to fit your needs.
 
-You can use `sl-util token list` to list all tokens available through [imperator's api](https://api-osmosis.imperator.co/swagger/) in the format that is copy-pasteable to `config.toml`.
+You can use `sl-util token list` to list all tokens available through imperator's api in the format that is copy-pasteable to `config.toml`.
 
 ```bash
 sl-util token list
